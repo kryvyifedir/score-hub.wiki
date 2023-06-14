@@ -1,6 +1,4 @@
-# Achievement__c 
-_[source](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/Achievement__c)_
-
+# Achievement__c _[source](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/Achievement__c)_
 `Achievement__c` sObject stores the list of available achievements.
 | Field  | Type | Purpose |
 | ------------- | ------------- | ------------- |
@@ -11,7 +9,7 @@ _[source](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/def
 | Goal__c  | Decimal (18:0)  | Numeric goal that user has to achieve for achievement to be considered "reached" for that user  |
 | Score__c  | Decimal (18:0) | Number of points granted to user after achievement is "reached". Used for leaderboards |
 
-# UserStat__c [link](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/UserStat__c)
+# UserStat__c _[source](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/UserStat__c)_
 `UserStat__c` sObject is used to track progress towards reaching an achievement for each user
 | Field  | Type | Purpose |
 | ------------- | ------------- | ------------- |
