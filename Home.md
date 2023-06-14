@@ -1,2 +1,0 @@
-GameForce Wiki
-First Page
