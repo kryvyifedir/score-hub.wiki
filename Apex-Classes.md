@@ -5,7 +5,7 @@ Class that hosts the logic related to firing `AchievementReached__e` events once
 # Selector Classes
 ## [AchievementSelector](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/classes/AchievementSelector.cls) 
 Class that hosts methods with SOQL queries related to `Achievement__c` sObject
-## UserSelector _[source](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/classes/UserSelector.cls)_
+## [UserSelector](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/classes/UserSelector.cls)
 SOQL Selectors for `User` sObject
 
 # Trigger Handlers
