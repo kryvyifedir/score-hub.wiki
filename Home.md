@@ -1,0 +1,2 @@
+GameForce Wiki
+First Page
