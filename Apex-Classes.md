@@ -2,6 +2,9 @@
 ## [AchievementReachedEventsManager](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/classes/AchievementReachedEventsManager.cls)
 Class that hosts the logic related to firing `AchievementReached__e` events once `UserStat__c.CurrentProgress__c` reaches the value saved in `Achievement__c.Goal__c` field
 
+## [GameForceLogger](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/classes/GameForceLogger.cls)
+Contains logic to store error messages in a GameForceLog__c sObject
+
 # Selector Classes
 ## [AchievementSelector](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/classes/AchievementSelector.cls) 
 Class that hosts methods with SOQL queries related to `Achievement__c` sObject
