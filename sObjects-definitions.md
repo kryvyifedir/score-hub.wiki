@@ -9,6 +9,14 @@
 | Goal__c  | Decimal (18:0)  | Numeric goal that user has to achieve for achievement to be considered "reached" for that user  |
 | Score__c  | Decimal (18:0) | Number of points granted to user after achievement is "reached". Used for leaderboards |
 
+# [GameForceLog__c](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/GameForceLog__c)
+`GameForceLog__c` sObject is used to store error logs
+| Field  | Type | Purpose |
+| ------------- | ------------- | ------------- |
+| Log  | Text Long | Error Log message |
+| UserId__c  | Text | Related User Id if it is relevant to log |
+| AchievementId__c  | Text | Related Achievement Id if it is relevant to log |
+
 # [UserStat__c](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/UserStat__c)
 `UserStat__c` sObject is used to track progress towards reaching an achievement for each user
 | Field  | Type | Purpose |
