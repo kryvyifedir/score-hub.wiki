@@ -8,21 +8,33 @@
 | Enabled__c  | Checkbox  | Disables the achievement. "False" by default |
 | Goal__c  | Decimal (18:0)  | Numeric goal that user has to achieve for achievement to be considered "reached" for that user  |
 | Score__c  | Decimal (18:0) | Number of points granted to user after achievement is "reached". Used for leaderboards |
+| Measurement__c  | Master-Detail | `Measurement__c` used to define if `Goal___c` was reached by the user |
 
-# [GameForceLog__c](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/GameForceLog__c)
-`GameForceLog__c` sObject is used to store error logs
+# [Log__c](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/GameForceLog__c)
+`Log__c` sObject is used to store error logs
 | Field  | Type | Purpose |
 | ------------- | ------------- | ------------- |
 | Log  | Text Long | Error Log message |
-| UserId__c  | Text | Related User Id if it is relevant to log |
-| AchievementId__c  | Text | Related Achievement Id if it is relevant to log |
 
-# [UserStat__c](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/UserStat__c)
-`UserStat__c` sObject is used to track progress towards reaching an achievement for each user
+# [Measurement__c](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/Measurement__c)
+`Measurement__c` defines a list of metrics that are tracked for each user. 
+| Field  | Type | Purpose |
+| ------------- | ------------- | ------------- |
+| UniqueIdentifier  | Text(50) | Unique name for the measurement |
+
+# [ReachedAchievement__c](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/ReachedAchievement__c)
+`ReachedAchievement__c` sObject stores a list of achievements that were already reached by users
 | Field  | Type | Purpose |
 | ------------- | ------------- | ------------- |
 | Key__c  | Formula (TEXT) | Unique combination of UserId and AchievementId |
-| UserId__c  | Lookup | Reference to a User |
+| User__c  | Lookup | Reference to a User |
 | Achievement__c  | MasterDetail | Reference to an Achievement |
-| CurrentProgress__c  | Decimal (18:0) | Numeric value representing the progress for a specific user towards an Achievement. Once value is equal or greater then value of Achievement__c.Goal__c - Achievement is considered to be "reached"|
-| Reached__c  | Checkbox | Marked as true, once Achievement is "reached"|
+
+# [UserMeasurements__c](https://github.com/kryvyifedir/game-force/tree/main/force-app/main/default/objects/UserMeasurements__c)
+`UserMeasurements__c` sObject stores per-user values of each metric defined in `Measurements__c` sObject
+| Field  | Type | Purpose |
+| ------------- | ------------- | ------------- |
+| Key__c  | Formula (TEXT) | Unique combination of User__c and Measurement__c |
+| User__c  | Lookup | Reference to a User |
+| Measurement__c  | MasterDetail | Reference to an Measurement |
+| Value__c  | MasterDetail | Reference to an Achievement |
